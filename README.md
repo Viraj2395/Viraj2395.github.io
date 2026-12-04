@@ -33,4 +33,4 @@ config.ts       all site content
 public/         favicon.svg, .nojekyll
 ```
 
-Based on the open-source DevPortfolio template by Ryan Fitzgerald.
+

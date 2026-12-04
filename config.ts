@@ -32,7 +32,7 @@ export const siteConfig = {
       description:
         "A full-stack event management prototype built with Next.js and Convex. Uses Clerk for secure authentication and Convex's real-time database for dynamic event filtering, category exploration and live attendance tracking, with a focus on performance, usability and clean architecture.",
       link: "https://github.com/Viraj2395",
-      skills: ["Next.js", "React", "Convex", "Clerk"],
+      skills: ["Next.js", "React"],
     },
     {
       name: "Trading Game",

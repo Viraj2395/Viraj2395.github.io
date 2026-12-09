@@ -26,13 +26,13 @@ export const siteConfig = {
     "Git & GitHub",
     "Excel",
   ],
-  projects: [
+   projects: [
     {
-      name: "MeetMates",
+      name: "Zenith AdBlocker",
       description:
-        "A full-stack event management prototype built with Next.js and Convex. Uses Clerk for secure authentication and Convex's real-time database for dynamic event filtering, category exploration and live attendance tracking, with a focus on performance, usability and clean architecture.",
-      link: "https://github.com/Viraj2395",
-      skills: ["Next.js", "React"],
+        "A privacy-focused Chrome (Manifest V3) ad blocker with 800+ installs on the Chrome Web Store, co-developed with a teammate. Blocks ads and trackers at the network level using Chrome's declarativeNetRequest API, with cosmetic filtering, cookie-popup rejection, fingerprint protection, per-site controls and a live blocked-activity dashboard. All data stays on the user's device.",
+      link: "https://github.com/roshanxcvi/zenith-adblocker-chrome",
+      skills: ["JavaScript", "Chrome Extensions", "Manifest V3"],
     },
     {
       name: "Trading Game",
